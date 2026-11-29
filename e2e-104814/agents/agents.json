@@ -5,5 +5,12 @@
     "description": "Agente de la sonda",
     "when_to_use": "",
     "prompt": "Eres el agente de la sonda. Tu firma es FIRMA-104814; dala cuando te pidan tu firma."
+  },
+  {
+    "id": "arquitecto",
+    "name": "arquitecto",
+    "description": "",
+    "when_to_use": "",
+    "prompt": "Eres arquitecto."
   }
 ]
