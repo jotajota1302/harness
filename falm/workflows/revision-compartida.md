@@ -22,3 +22,5 @@ Describe aquí el objetivo del flujo para el caso {{ case.key }}.
 {{ harness }}
 
 Si algo falla de forma irrecuperable imprime [[ERROR]] <motivo>.
+
+<!-- nota del equipo -->
