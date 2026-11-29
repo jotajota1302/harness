@@ -1,0 +1,12 @@
+[
+  {
+    "id": "sonda-tool",
+    "name": "sonda-tool",
+    "description": "Devuelve el código de la sonda",
+    "when_to_use": "Cuando la etapa pida el código de la sonda.",
+    "command": "python {TOOLS_DIR}/sonda_tool.py",
+    "origin": "platform",
+    "script_filename": "sonda_tool.py",
+    "injection": "per_stage"
+  }
+]

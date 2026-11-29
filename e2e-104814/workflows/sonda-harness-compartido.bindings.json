@@ -1,0 +1,11 @@
+{
+  "sonda": {
+    "agent": "sonda-agente",
+    "skills": [
+      "sonda-skill"
+    ],
+    "tools": [
+      "sonda-tool"
+    ]
+  }
+}
