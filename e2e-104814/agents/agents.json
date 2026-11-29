@@ -12,5 +12,12 @@
     "description": "",
     "when_to_use": "",
     "prompt": "Eres arquitecto."
+  },
+  {
+    "id": "tester",
+    "name": "tester",
+    "description": "",
+    "when_to_use": "",
+    "prompt": "Eres tester."
   }
 ]

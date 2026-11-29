@@ -8,5 +8,14 @@
     "origin": "platform",
     "script_filename": "sonda_tool.py",
     "injection": "per_stage"
+  },
+  {
+    "id": "cuenta-lineas",
+    "name": "cuenta-lineas",
+    "description": "Cuenta",
+    "when_to_use": "",
+    "command": "python {TOOLS_DIR}/cuenta.py",
+    "origin": "platform",
+    "script_filename": "cuenta.py"
   }
 ]
